@@ -1,47 +1,61 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17184d"><title>Happy 22nd Birthday, Nisha! 💙</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b4d"><title>Nisha's Doraemon Birthday Surprise 💙</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px 14px;display:grid;place-items:center;overflow-x:hidden;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:white;background:radial-gradient(circle at 20% 15%,#526bff 0,transparent 30%),radial-gradient(circle at 85% 80%,#a33c9b 0,transparent 32%),linear-gradient(135deg,#101b4d,#25134e 65%,#481c59)}
-.card{width:min(720px,100%);min-height:520px;padding:clamp(24px,6vw,52px);border:1px solid #ffffff45;border-radius:30px;background:#ffffff16;backdrop-filter:blur(14px);box-shadow:0 25px 80px #0005;text-align:center;display:flex;flex-direction:column;justify-content:center}
-.slide{display:none;animation:appear .4s ease}.slide:target{display:flex;flex-direction:column;align-items:center}#welcome{display:flex;flex-direction:column;align-items:center}
-body:has(.slide:target) #welcome{display:none}
-.emoji{font-size:clamp(58px,12vw,90px);animation:bob 2.3s ease-in-out infinite}.kicker{letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:800;color:#ffd5e7;margin-top:12px}
-h1{font-size:clamp(38px,9vw,70px);line-height:1.02;margin:15px 0}h2{font-size:clamp(27px,6vw,42px);margin:12px 0}
-p{font-size:clamp(16px,3.5vw,19px);line-height:1.7;color:#f8efff;margin:10px 0}
-nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:14px 24px;font-size:16px;font-weight:800;color:#381347;background:linear-gradient(135deg,#ffe1ef,#ffc2d9);box-shadow:0 8px 25px #0003}.secondary{background:#ffffff20;color:white;border:1px solid #ffffff55}
-small,footer{font-size:13px;color:#e5d7ff;margin-top:20px}
-@keyframes bob{50%{transform:translateY(-12px) rotate(4deg)}}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:18px 12px;display:grid;place-items:center;overflow-x:hidden;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;background:radial-gradient(circle at 15% 12%,#526bff 0,transparent 30%),radial-gradient(circle at 85% 82%,#a33c9b 0,transparent 32%),linear-gradient(135deg,#101b4d,#25134e 65%,#481c59)}
+.card{width:min(760px,100%);min-height:90vh;padding:clamp(18px,4vw,42px);border:1px solid #ffffff55;border-radius:30px;background:#ffffff18;backdrop-filter:blur(14px);box-shadow:0 25px 80px #0005;text-align:center;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.slide{display:none;animation:pop .5s ease}.slide:target{display:flex;flex-direction:column;align-items:center}#welcome{display:flex;flex-direction:column;align-items:center}body:has(.slide:target) #welcome{display:none}
+.reaction{width:min(100%,490px);margin:0 auto 12px;position:relative;display:flex;flex-direction:column;align-items:center}
+.reaction img{display:block;width:100%;height:clamp(245px,48vh,390px);object-fit:contain;border-radius:24px;filter:drop-shadow(0 14px 24px #0005);animation:float 2.2s ease-in-out infinite}
+.bubble{position:relative;max-width:95%;margin-top:-4px;padding:11px 18px;border-radius:20px;background:#fff;color:#24315f;font-size:15px;font-weight:800;box-shadow:0 7px 20px #0003}
+.bubble:before{content:"";position:absolute;top:-9px;left:50%;transform:translateX(-50%);border-left:10px solid transparent;border-right:10px solid transparent;border-bottom:10px solid white}
+.kicker{letter-spacing:2.5px;text-transform:uppercase;font-size:12px;font-weight:850;color:#ffd5e7;margin-top:8px}.emoji{font-size:48px;animation:bounce 1.3s infinite}
+h1{font-size:clamp(38px,9vw,68px);line-height:1.02;margin:15px 0}h2{font-size:clamp(26px,6vw,42px);margin:10px 0}p{font-size:clamp(16px,3.5vw,19px);line-height:1.65;color:#f8efff;margin:10px 0}
+nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:14px 22px;font-size:15px;font-weight:850;color:#381347;background:linear-gradient(135deg,#ffe1ef,#ffc2d9);box-shadow:0 8px 25px #0003}.ghost{background:#ffffff20;color:white;border:1px solid #ffffff55}
+small{font-size:12px;color:#e5d7ff;margin-top:16px}
+.welcome-gif{width:min(88%,420px);height:clamp(230px,40vh,340px);object-fit:contain;filter:drop-shadow(0 12px 22px #0005);animation:float 2s infinite}
+.confetti{font-size:28px;letter-spacing:10px;animation:bounce 1.4s infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}@keyframes bounce{50%{transform:translateY(-8px) scale(1.06)}}@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+@media(max-width:420px){.card{min-height:94vh;padding:16px}.reaction img{height:clamp(220px,40vh,310px)}p{line-height:1.55}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
 </style></head><body><main class="card">
-<section id="welcome"><div class="emoji">🎁</div><div class="kicker">A tiny surprise is waiting...</div><h1>Hey Nisha! 💙</h1><p>Someone has made a little corner of the internet just for you.<br>And yes, the person responsible is definitely a little dramatic. 😂</p><nav><a class="btn" href="#s1">Open your surprise ✨</a></nav><small>P.S. Doraemon, don't act surprised. We know you love attention. 😌</small></section>
+<section id="welcome"><div class="confetti">🎉 💙 🎂 💙 🎉</div><img class="welcome-gif" src="https://media1.tenor.com/m/yyeKg2DU1GcAAAAd/doraemon-dancing.gif" alt="Doraemon dancing"><div class="kicker">A special surprise for you</div><h1>Hey Nisha! 💙</h1><p>Doraemon has travelled all the way from the future… just to celebrate your 22nd birthday! 😂</p><nav><a class="btn" href="#s1">Open your surprise ✨</a></nav><small>P.S. Your personal Doraemon is waiting. 😌</small></section>
 <section class="slide" id="s1">
+      <div class="reaction"><img src="https://media1.tenor.com/m/yyeKg2DU1GcAAAAd/doraemon-dancing.gif" alt="Doraemon animated reaction" loading="eager"><div class="bubble">Doraemon is already celebrating your birthday!</div></div>
       <div class="emoji">🎉</div><div class="kicker">Today is all about you</div><h2>HAPPY 22ND BIRTHDAY, NISHA!</h2><p>Twenty-two! 🥳 Officially 22 years of being cute, confusing, funny, and occasionally impossible to understand. May this year bring you big smiles, beautiful memories, good health, success, and all the happiness you deserve. 💖</p>
-      <nav><a class="btn" href="#s2">Next surprise →</a></nav><small>Slide 1 of 8 · Keep smiling, Nisha! 💗</small>
+      <nav><a class="btn" href="#s2">Next surprise →</a></nav><small>Slide 1 of 8 · Doraemon is here for you 💙</small>
     </section>
 <section class="slide" id="s2">
+      <div class="reaction"><img src="https://media1.tenor.com/m/buhldH6hIhkAAAAM/doraemon-talk.gif" alt="Doraemon animated reaction" loading="eager"><div class="bubble">Doraemon says: Haan haan, main hi hoon! 😎</div></div>
       <div class="emoji">💙</div><div class="kicker">One special nickname</div><h2>Hello, my Doraemon! 🤖</h2><p>Nisha naam toh suna hi hoga… but mere liye tum toh our very own Doraemon ho! 😂 Bas difference itna hai ki tumhare pocket se gadgets nahi, kabhi-kabhi drama, nakhre aur random surprises nikalte hain. Keep being your adorable, one-of-a-kind self!</p>
-      <nav><a class="btn secondary" href="#s1">← Back</a><a class="btn" href="#s3">Next surprise →</a></nav><small>Slide 2 of 8 · Keep smiling, Nisha! 💗</small>
+      <nav><a class="btn ghost" href="#s1">← Back</a><a class="btn" href="#s3">Next surprise →</a></nav><small>Slide 2 of 8 · Doraemon is here for you 💙</small>
     </section>
 <section class="slide" id="s3">
+      <div class="reaction"><img src="https://media1.tenor.com/m/kVoXh1XMS2AAAAAd/doraemon-crying-laugh.gif" alt="Doraemon animated reaction" loading="eager"><div class="bubble">Doraemon.exe has stopped laughing 😂</div></div>
       <div class="emoji">😂</div><div class="kicker">A very serious birthday report</div><h2>22-year-old Doraemon: User Manual</h2><p>1. Handle with care. 2. Feed with compliments. 3. Never disturb during mood swings. 4. Keep unlimited patience in stock. 5. If she says “kuch nahi”, investigate carefully. 6. Emergency solution: cake. Lots of cake. 🎂😂</p>
-      <nav><a class="btn secondary" href="#s2">← Back</a><a class="btn" href="#s4">Next surprise →</a></nav><small>Slide 3 of 8 · Keep smiling, Nisha! 💗</small>
+      <nav><a class="btn ghost" href="#s2">← Back</a><a class="btn" href="#s4">Next surprise →</a></nav><small>Slide 3 of 8 · Doraemon is here for you 💙</small>
     </section>
 <section class="slide" id="s4">
+      <div class="reaction"><img src="https://media1.tenor.com/m/XCI9evLXjHcAAAAd/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93-doraemon.gif" alt="Doraemon animated reaction" loading="eager"><div class="bubble">A big warm Doraemon hug for you!</div></div>
       <div class="emoji">🌟</div><div class="kicker">A wish from the heart</div><h2>I hope life is extra kind to you</h2><p>I hope you get reasons to smile even on ordinary days. I hope your hard work turns into achievements, your dreams find their way to you, and the people around you remind you how special you are. Never stop laughing, learning, glowing, and being YOU. 🥹✨</p>
-      <nav><a class="btn secondary" href="#s3">← Back</a><a class="btn" href="#s5">Next surprise →</a></nav><small>Slide 4 of 8 · Keep smiling, Nisha! 💗</small>
+      <nav><a class="btn ghost" href="#s3">← Back</a><a class="btn" href="#s5">Next surprise →</a></nav><small>Slide 4 of 8 · Doraemon is here for you 💙</small>
     </section>
 <section class="slide" id="s5">
+      <div class="reaction"><img src="https://media.tenor.com/OlKZmjXdzYIAAAAM/doraemon-eating.gif" alt="Doraemon animated reaction" loading="eager"><div class="bubble">Cake inspection: Doraemon approved! 🍰</div></div>
       <div class="emoji">🎂</div><div class="kicker">Birthday rules</div><h2>Your 22nd-year mission</h2><p>More adventures. More crazy photos. More unforgettable memories. Less overthinking. Zero unnecessary stress. Unlimited laughter. And obviously… unlimited birthday treats for everyone. 😌🍰 Remember, being 22 is a big responsibility — especially the responsibility of sharing cake!</p>
-      <nav><a class="btn secondary" href="#s4">← Back</a><a class="btn" href="#s6">Next surprise →</a></nav><small>Slide 5 of 8 · Keep smiling, Nisha! 💗</small>
+      <nav><a class="btn ghost" href="#s4">← Back</a><a class="btn" href="#s6">Next surprise →</a></nav><small>Slide 5 of 8 · Doraemon is here for you 💙</small>
     </section>
 <section class="slide" id="s6">
+      <div class="reaction"><img src="https://media.tenor.com/9NSReX5VbXEAAAAM/doremon.gif" alt="Doraemon animated reaction" loading="eager"><div class="bubble">No more tears, Nisha. Keep smiling!</div></div>
       <div class="emoji">🫶</div><div class="kicker">A little reminder</div><h2>Stay the same kind of special</h2><p>You don't have to be perfect to make the world brighter. Your little quirks, your laugh, your silly side, and the way you are make you YOU. So keep shining in your own style, Doraemon. The world needs more genuine smiles like yours. 💙</p>
-      <nav><a class="btn secondary" href="#s5">← Back</a><a class="btn" href="#s7">Next surprise →</a></nav><small>Slide 6 of 8 · Keep smiling, Nisha! 💗</small>
+      <nav><a class="btn ghost" href="#s5">← Back</a><a class="btn" href="#s7">Next surprise →</a></nav><small>Slide 6 of 8 · Doraemon is here for you 💙</small>
     </section>
 <section class="slide" id="s7">
+      <div class="reaction"><img src="https://media1.tenor.com/m/yyeKg2DU1GcAAAAd/doraemon-dancing.gif" alt="Doraemon animated reaction" loading="eager"><div class="bubble">Doraemon is cheering for your dreams!</div></div>
       <div class="emoji">🎊</div><div class="kicker">One last thing...</div><h2>Make a wish, Nisha!</h2><p>Close your eyes for a second, make your biggest wish, and promise yourself that you'll give it a chance this year. May your 22nd chapter be full of unexpected happiness, lovely people, exciting opportunities, and memories worth keeping forever. 🌈</p>
-      <nav><a class="btn secondary" href="#s6">← Back</a><a class="btn" href="#s8">Next surprise →</a></nav><small>Slide 7 of 8 · Keep smiling, Nisha! 💗</small>
+      <nav><a class="btn ghost" href="#s6">← Back</a><a class="btn" href="#s8">Next surprise →</a></nav><small>Slide 7 of 8 · Doraemon is here for you 💙</small>
     </section>
 <section class="slide" id="s8">
+      <div class="reaction"><img src="https://media1.tenor.com/m/yyeKg2DU1GcAAAAd/doraemon-dancing.gif" alt="Doraemon animated reaction" loading="eager"><div class="bubble">Mission complete: Birthday smile unlocked! 💙</div></div>
       <div class="emoji">💌</div><div class="kicker">From your not-so-secret well-wisher</div><h2>Happiest Birthday, Doraemon! 💙</h2><p>Thank you for being you. Keep smiling, keep laughing, and keep annoying the universe with your cuteness. 😂 I hope this little surprise made your day a bit more special. Have the most amazing 22nd birthday, Nisha! You deserve all the good things. ❤️</p>
-      <nav><a class="btn secondary" href="#s7">← Back</a><a class="btn" href="#welcome">Replay from start ↻</a></nav><small>Slide 8 of 8 · Keep smiling, Nisha! 💗</small>
+      <nav><a class="btn ghost" href="#s7">← Back</a><a class="btn" href="#welcome">Replay from start ↻</a></nav><small>Slide 8 of 8 · Doraemon is here for you 💙</small>
     </section>
-<footer>Made with smiles, silly jokes & a little extra affection 💗</footer></main></body></html>
+<small>Made with smiles, silly jokes & a little extra affection 💗 · GIFs via Tenor</small></main></body></html>
